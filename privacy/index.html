@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Dualsub Privacy Policy</title>
+  <link rel="icon" href="../assets/dualsub.png">
+  <link rel="stylesheet" href="../assets/pages.css">
+</head>
+<body>
+<div class="shell">
+  <header class="brand"><img src="../assets/dualsub.png" alt="" width="40" height="40"> Dualsub</header>
+  <main>
+    <h1>Dualsub Privacy Policy</h1>
+    <p class="lead">Last updated: <time datetime="2026-12-03">December 3, 2026</time></p>
+    <article>
+      <p>Dualsub displays a translation alongside the original captions on YouTube. The extension does not sell personal data or send your captions, translations, or preferences to the developer. The separate website and forms are described below.</p>
+      <h2>What stays on your device</h2>
+      <p>Dualsub reads captions from the current YouTube player and translates them on your device using Chrome’s built-in Translator API. Caption text and translations are held temporarily in memory, not saved by the extension. Dualsub doesn’t store your viewing history or video URLs.</p>
+      <p>Dualsub uses <code>chrome.storage.local</code> to remember whether it’s on, your chosen translation language, and when to show its optional rating prompt. These settings are stored locally.</p>
+      <h2>Network requests</h2>
+      <p>Dualsub doesn’t send captions or translations to a server. Chrome may download the language files it needs for on-device translation. Chrome handles that download.</p>
+      <h2>Pages Dualsub opens</h2>
+      <ul>
+        <li>Dualsub opens a welcome page when you install it and an uninstall page when you remove it.</li>
+        <li>If you choose to open YouTube from Dualsub, it opens <code>https://www.youtube.com/</code>.</li>
+        <li>If you rate Dualsub in the popup, it opens the feedback page or the Chrome Web Store reviews page. Clicking a star in Dualsub does not publish a review.</li>
+      </ul>
+      <h2>Website analytics and feedback</h2>
+      <p>The welcome, uninstall, and feedback pages use Umami to measure visits. This runs on those pages, not in the extension or on this privacy page.</p>
+      <p>If you submit the optional uninstall or feedback form, Google Forms processes the details you choose to provide and makes them available to the developer. The forms don’t collect email addresses. Please don’t include personal information in your response.</p>
+      <h2>Chrome permissions</h2>
+      <ul>
+        <li><code>storage</code> keeps your preferences and rating prompt status on your device.</li>
+        <li><code>scripting</code> lets Dualsub run on already open YouTube tabs and check whether the player has a captions track.</li>
+        <li><code>activeTab</code> grants temporary access to the current tab when you open Dualsub from the Chrome toolbar. Caption features are limited to YouTube.</li>
+        <li><code>https://www.youtube.com/*</code> lets Dualsub run on YouTube and detect when you navigate to a supported video without reloading the page. Dualsub reads captions only on supported watch pages.</li>
+      </ul>
+      <h2>Contact</h2>
+      <p>For privacy questions, open an issue in the <a href="https://github.com/alxrum/dualsub-pages/issues">Dualsub support repository</a>. Issues are public, so don’t include private information. You can also use the <a href="../feedback/">feedback form</a> to send a note to the developer instead of posting publicly.</p>
+      <h2>Trademarks</h2>
+      <p>Dualsub is independent and is not affiliated with or endorsed by Google or YouTube. YouTube and Chrome are trademarks of Google LLC.</p>
+    </article>
+  </main>
+</div>
+</body>
+</html>

@@ -6,4 +6,4 @@
 
 Open the HTML files directly for a local preview. The two annotated Welcome illustrations are rendered at 2×. Umami is off in local previews.
 
-Feedback submission is disabled until each form has its own Google Forms configuration. The privacy policy is hosted separately.
+The uninstall and feedback pages submit to separate Google Forms without collecting email. See the [privacy policy](https://alxrum.github.io/dualsub-pages/privacy/) for details on the extension, forms, and site analytics.
