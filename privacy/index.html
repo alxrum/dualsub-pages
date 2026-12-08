@@ -13,14 +13,14 @@
   <header class="brand"><img src="../assets/dualsub.png" alt="" width="40" height="40"> Dualsub</header>
   <main>
     <h1>Dualsub Privacy Policy</h1>
-    <p class="lead">Last updated: <time datetime="2026-12-03">December 3, 2026</time></p>
+    <p class="lead">Last updated: <time datetime="2026-12-08">December 8, 2026</time></p>
     <article>
       <p>Dualsub displays a translation alongside the original captions on YouTube. The extension does not sell personal data or send your captions, translations, or preferences to the developer. The separate website and forms are described below.</p>
       <h2>What stays on your device</h2>
-      <p>Dualsub reads captions from the current YouTube player and translates them on your device using Chrome’s built-in Translator API. Caption text and translations are held temporarily in memory, not saved by the extension. Dualsub doesn’t store your viewing history or video URLs.</p>
+      <p>Dualsub reads captions on the current YouTube video. It can display an existing caption track in your chosen language. When it translates captions itself, it uses Chrome’s built-in Translator API on your device. Dualsub keeps caption text and translations temporarily in memory. It does not save them, your viewing history, or video URLs.</p>
       <p>Dualsub uses <code>chrome.storage.local</code> to remember whether it’s on, your chosen translation language, and when to show its optional rating prompt. These settings are stored locally.</p>
       <h2>Network requests</h2>
-      <p>Dualsub doesn’t send captions or translations to a server. Chrome may download the language files it needs for on-device translation. Chrome handles that download.</p>
+      <p>Dualsub may request an existing caption track from YouTube using the track address supplied by the video player. That request identifies the video and track and is sent to YouTube without cookies. Dualsub does not send the caption text or its own translations to the developer or to a remote translation service. Chrome may separately download the language files it needs for on-device translation.</p>
       <h2>Pages Dualsub opens</h2>
       <ul>
         <li>Dualsub opens a welcome page when you install it and an uninstall page when you remove it.</li>
